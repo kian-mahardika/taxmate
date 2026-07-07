@@ -1,0 +1,17 @@
+TaxMate_Vercel_Complete/
+  index.html
+  vercel.json
+  package.json
+  site.webmanifest
+  robots.txt
+  README.md
+  DEPLOYMENT_GUIDE.md
+  assets/
+    taxmate-logo.png
+    favicon-32.png
+    favicon-192.png
+    apple-touch-icon.png
+    icon-512.png
+  docs/
+    TaxMate_Frameworks_Akademik_Profesional.html
+    TaxMate_Frameworks_Data_Dashboard.xlsx

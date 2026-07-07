@@ -1,0 +1,20 @@
+{
+  "name": "taxmate-vercel-static",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TaxMate static web app for Vercel deployment.",
+  "scripts": {
+    "dev": "vercel dev",
+    "preview": "python3 -m http.server 3000",
+    "build": "echo Static site ready"
+  },
+  "keywords": [
+    "taxmate",
+    "tax-tech",
+    "coretax",
+    "spt",
+    "vercel",
+    "static-site"
+  ],
+  "license": "UNLICENSED"
+}
